@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: #F7F5F0;
+  color: #1A1916;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom checkbox */
+.cb {
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid #C8C3B8;
+  border-radius: 5px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  background: white;
+  margin-top: 3px;
+}
+
+.cb.checked {
+  background: #2D5A3D;
+  border-color: #2D5A3D;
+}
+
+.cb.checked::after {
+  content: '';
+  display: block;
+  width: 5px;
+  height: 9px;
+  border: 2px solid white;
+  border-top: none;
+  border-left: none;
+  transform: rotate(45deg) translate(-1px, -1px);
+}
+
+/* Section mini progress bar */
+.sec-progress-bar { height: 2px; background: #DDD9D0; }
+.sec-progress-fill {
+  height: 100%;
+  background: #2D5A3D;
+  transition: width 0.3s ease;
+}
