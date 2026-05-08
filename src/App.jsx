@@ -35,7 +35,7 @@ export default function App() {
         {/* Hero */}
         <section className="pt-16 pb-12 border-b border-border" id="top">
           <p className="font-mono text-[11px] tracking-[0.12em] text-muted2 uppercase mb-5">
-            Digital Hygiene · Digital Separation Checklist
+            PRIVATE AGAIN · Digital Separation Checklist
           </p>
 
           <h1 className="text-[clamp(22px,5vw,30px)] font-light leading-[1.35] text-stone mb-4 max-w-[480px]">
@@ -187,7 +187,7 @@ export default function App() {
       <footer className="border-t border-border py-6">
         <div className="max-w-[640px] mx-auto px-5 flex justify-between items-center flex-wrap gap-3">
           <span className="font-mono text-[12px] text-muted2">
-            Digital Hygiene · Nothing stored · No account required
+            PRIVATE AGAIN · Nothing stored · No account required
           </span>
         </div>
       </footer>

@@ -1,4 +1,4 @@
-# Digital Hygiene — Digital Separation Checklist
+# PRIVATE AGAIN — Digital Separation Checklist
 
 A private, browser-based checklist for reviewing shared accounts, location settings, and digital access after a breakup, separation, or major life change.
 
@@ -8,7 +8,7 @@ No account required. Nothing is stored. Close the tab and leave no trace.
 
 ## What it is
 
-Digital Hygiene is a single-page web app that guides users through the most commonly overlooked digital tasks after separation — shared passwords, location sharing, connected devices, family accounts, and finances.
+PRIVATE AGAIN is a single-page web app that guides users through the most commonly overlooked digital tasks after separation — shared passwords, location sharing, connected devices, family accounts, and finances.
 
 The product insight is the privacy architecture: every existing tool in this space requires an account or stores data. For someone navigating a sensitive personal situation, that's a real risk. This tool runs entirely in the browser, stores nothing, and disappears when the tab closes.
 
