@@ -4,6 +4,8 @@ A private, browser-based checklist for reviewing shared accounts, location setti
 
 No account required. Nothing is stored. Close the tab and leave no trace.
 
+> **Privacy first:** No user data is collected, stored, or transmitted. Built for local-only execution.
+
 ---
 
 ## What it is
